@@ -61,7 +61,6 @@ const MUSIC_LIBRARY = [
       { title: 'feellikethis', src: 'music/2026/feellikethis.mp3' },
       { title: 'feltthat', src: 'music/2026/feltthat.mp3' },
       { title: 'firstdayback', src: 'music/2026/firstdayback.mp3' },
-      { title: 'hesi', src: 'music/prince/hesi.mp3' },
       { title: 'issa issa', src: 'music/2026/issa issa.mp3' },
       { title: 'machete', src: 'music/2026/machete.mp3' },
       { title: 'makeherfamous', src: 'music/2026/makehrfamous remaster.mp3' },
@@ -318,6 +317,18 @@ const MUSIC_LIBRARY = [
     coverFallback: null,
     durationText: '',
     tracks: [
+      { title: 'PRINCE', src: 'music/prince/PRINCE.mp3' },
+      { title: 'SUPERSTAR', src: 'music/prince/SUPERSTAR.mp3' },
+      { title: 'DONT CATCH ME (VENDETTA)', src: 'music/prince/DONTCATCHME.mp3' },
+      { title: 'LIFE IS SO AMAZING', src: 'music/prince/LIFEISSOAMAZING.mp3' },
+      { title: 'WHAT YOU SAID?', src: 'music/prince/WHATYOUSAID.mp3' },
+      { title: 'BATTLE OF THE BANDS', src: 'music/prince/BATTLEOFTHEBANDS.mp3' },
+      { title: 'JIMI HENDRIX', src: 'music/prince/jimmihendrix full.mp3' },
+      { title: 'FEEL LIKE THIS', src: 'music/prince/FEELLIKETHIS.mp3' },
+      { title: 'RIP LIL PEEP', src: 'music/prince/RIPLILPEEP.mp3' },
+      { title: 'HESI', src: 'music/prince/HESI.mp3' },
+      { title: 'ACCUTANE', src: 'music/prince/ACCUTANE.mp3' },
+      { title: 'SICKINTHEHEAD', src: 'music/prince/SICKINTHEHEAD.mp3' }
     ]
   },
   {
