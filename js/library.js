@@ -63,7 +63,6 @@ const MUSIC_LIBRARY = [
       { title: 'firstdayback', src: 'music/2026/firstdayback.mp3' },
       { title: 'hesi', src: 'music/prince/hesi.mp3' },
       { title: 'issa issa', src: 'music/2026/issa issa.mp3' },
-      { title: 'jimihendrix', src: 'music/2026/jimihendrix.mp3' },
       { title: 'machete', src: 'music/2026/machete.mp3' },
       { title: 'makeherfamous', src: 'music/2026/makehrfamous remaster.mp3' },
       { title: 'onarun', src: 'music/2026/onarun.mp3' },
