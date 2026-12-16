@@ -3,6 +3,16 @@ window.Booth = {
 
   projects: [
     {
+      id: 'babyosama',
+      title: 'baby osama',
+      folder: 'babyosama',
+      cover: 'https://nobells.blog/wp-content/uploads/2023/08/Screenshot-2023-08-24-at-11.09.24-AM.png',
+      coverFallback: null,
+      durationText: '',
+      tracks: [
+      ]
+    },
+    {
       id: 'hawsa',
       title: 'hawsa',
       folder: 'hawsa',
