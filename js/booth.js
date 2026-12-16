@@ -10,6 +10,7 @@ window.Booth = {
       coverFallback: null,
       durationText: '',
       tracks: [
+          { title: 'POP IT FOR ME', src: 'music/babyosama/BABY OSAMA X PBM - POP IT FOR ME (12.15.26) MSTR.mp3' }
       ]
     },
     {
