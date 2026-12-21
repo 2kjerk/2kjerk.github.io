@@ -201,6 +201,7 @@ const MUSIC_LIBRARY = [
     coverFallback: 'music/break/Folder.jpg',
     durationText: '',
     tracks: [
+      { title: 'ODE', src: 'music/break/15 _ode_ V1.mp3' },
       { title: 'LEAVING HELLA STAINS', src: 'music/break/leavinghellastains.mp3' },
       { title: 'TYPE OF WAY', src: 'music/break/typeofway.mp3' },
       { title: 'HOW IT GO', src: 'music/break/howitgo.mp3' },
